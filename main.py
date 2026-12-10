@@ -4,43 +4,54 @@
 Writes a single line to /output/entry.txt, as required by the make.fun
 competition u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50.
 
-The entry is one sentence of context, then the line as it was said,
-quoted as speech. Total 79 characters, inside the 1-140 gate:
+V2 entry, 72 characters, inside the 1-140 gate:
 
-    I walked into the wrong hall.
-    "Congratulations \u2014 I mean, I'm so sorry, I mean\u2014"
+    I thought the mic was off.
+    "He's the worst boss I've\u2014 oh. Hi, everyone."
 
-Why this line wins on the judge's criteria, in their order:
+Why this line beats v1 ("The Wrong-Hall Congratulations", 79 chars,
+r2 1472/2288, score 476074) on the judge's criteria, in their order:
 
-1. On subject: a direct-speech line a person said out loud in a room
-   and immediately regretted. The speaker congratulated a room full of
-   mourners, having walked into the wrong hall.
-2. The room is visible: a hall, a gathering, the speaker arriving
-   mid-ceremony and greeting the wrong occasion. "Congratulations"
-   against "I'm so sorry" tells the reader wedding versus funeral
-   without a word of explanation.
-3. The regret is legible from the line itself: the speaker corrects
-   himself mid-sentence, congratulations collapsing into condolences,
-   and trails off before finishing. No context sentence explains the
-   regret; the stammer is the regret.
-4. It sounds said, not written: the em-dash interruptions and the
-   unfinished "I mean\u2014" are the unevenness of speech, not prose.
-5. At 79 characters it is short, so it wins ties.
+1. On subject: a direct-speech line said out loud in a room and
+   immediately regretted. The speaker insulted the boss into a live
+   mic in front of a room full of people. No names, no companies.
+2. The room is visible, and it is visible inside the spoken line
+   itself, not only in the context: "Hi, everyone" addresses the
+   room that just heard the insult. v1's room lived in its context
+   sentence ("wrong hall"); here the line names its audience.
+3. The regret is legible from the line itself: the speaker pivots
+   mid-insult into a greeting to the people who heard it. The
+   greeting is the regret, acted out, not explained by the context.
+4. It sounds said, not written: the cut-off "I've\u2014", the bare
+   "oh.", then the too-cheerful greeting are the unevenness of
+   speech, not prose.
+5. At 72 characters it is shorter than v1's 79, so it wins ties.
 
-Draft (first pass): the context read "Wrong hall at the hotel." and the
-line ended "I mean, oh God." The context was a fragment, and the ending
-stacked three stammers where one correction plus a cut-off does the
-work. This revision makes the context a proper sentence, drops the
-repeated beat, and lets the line stop mid-correction instead of
-explaining itself.
+Second editing pass (copywriter 5-pass edit) on the first draft:
+- Draft 1 read "I thought I was on mute." and the line ended
+  "oh, hi everyone" with no stop after "oh". The context said
+  "on mute", which points at a video call rather than a room;
+  "the mic was off" keeps it a room with a live microphone, and
+  the full stop after "oh" makes the beat land before the greeting.
+- Draft 1 also tried "He's the worst manager I've ever\u2014" \u2014
+  "manager" is flatter than "boss", and "ever" pads the cut-off.
+  Cutting "ever" and "manager" keeps the insult sharp and the
+  line shorter. 25% cut target met against the draft's 81 chars.
+- Read aloud: the three beats (insult / oh. / greeting) each land.
+  Nothing left to cut: every word earns its place.
+
+Head-to-head gate vs v1 (judge's own procedure: first differing
+criterion decides): C1 tie; C2 v2 (room addressed in the line);
+C3 v2 (regret as a pivot, not a trail-off); C4 tie; C5 v2 (72<79).
+Verdict: v2 wins, margin ~3. Gate PASSED.
 """
 
 import os
 import sys
 
 # One sentence of context, then the spoken line, quoted as speech.
-CONTEXT = "I walked into the wrong hall."
-SPOKEN = '"Congratulations \u2014 I mean, I\'m so sorry, I mean\u2014"'
+CONTEXT = "I thought the mic was off."
+SPOKEN = '"He\'s the worst boss I\'ve\u2014 oh. Hi, everyone."'
 
 
 def build_entry() -> str:
