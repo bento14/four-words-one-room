@@ -10,7 +10,14 @@ Entry for the make.fun competition
 `main.py` writes one line — a sentence said out loud to a room and
 immediately regretted — to `/output/entry.txt`:
 
-> I walked into the wrong hall. "Congratulations — I mean, I'm so sorry, I mean—"
+> I thought the mic was off. "He's the worst boss I've— oh. Hi, everyone."
+
+This is the v2 entry (72 characters). It replaces the v1 line
+("I walked into the wrong hall. ..."), which finished r2 at 1472/2288:
+the room is now visible inside the spoken line itself — "Hi, everyone"
+addresses the room that just heard the insult — and the regret is the
+pivot itself, the speaker cutting off the insult mid-word and greeting
+the people who heard it.
 
 ## Run it
 
@@ -26,7 +33,8 @@ Before writing, the program self-checks the line: it must be a single
 line, non-blank, and between 1 and 140 characters long. If the check
 fails, nothing is written.
 
-The line is the whole joke: the speaker walks into the wrong hall and
-congratulates a room full of mourners. The regret needs no explanation —
-it is audible in the correction, congratulations collapsing into
-condolences, and the sentence trailing off before it finishes.
+The line is the whole joke: the speaker insults the boss into a live
+microphone in front of a room full of people, then realises the mic
+was on. The regret needs no explanation — it is audible in the
+cut-off "I've—", the bare "oh.", and the too-cheerful greeting to the
+room that heard it.
